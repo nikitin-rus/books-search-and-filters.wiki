@@ -7,3 +7,4 @@ Current tasks:
 - Make layout adaptive.
 - Wrap service functions into class.
 - Remove reloading of book cards when sorting.
+- Make checkbox as custom element
