@@ -5,3 +5,4 @@ Current tasks:
 - Add popup with info about book when clicking on book card.
 - Make setting default attributes for custom elements.
 - Make layout adaptive.
+- Wrap service functions into class
